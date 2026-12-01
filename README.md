@@ -92,7 +92,9 @@ bun run test       # Vitest: 생성 엔진·공유 링크·내보내기·히스�
 
 ## Deploy
 
-Firebase Hosting에 정적 사이트(`dist/client`)로 배포합니다.
+Firebase Hosting에 정적 사이트(`dist/client`)로 배포합니다. `main`에 푸시하면
+GitHub Actions가 빌드해 자동으로 배포하고, PR은 미리보기 채널로 올라갑니다
+(`.github/workflows/`). 로컬에서 바로 올릴 때는:
 
 ```sh
 bun run build
