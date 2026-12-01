@@ -31,7 +31,13 @@
   <img alt="GitHub Actions" src="https://github.com/bomigrace-byte/logo-generator_glyphic/actions/workflows/firebase-hosting-merge.yml/badge.svg" />
 </p>
 
-![Glyphic](public/og.jpg)
+<p align="center">
+  <img src="docs/studio-results.png" alt="Glyphic 스튜디오 결과 화면 — 아이디어명 '골목 빵집', 브랜드명 '아침'" width="100%" />
+</p>
+
+<p align="center">
+  <sub>아이디어명과 브랜드명을 넣으면 세 방향의 마크·팔레트·타입이 한 번에 나옵니다. 위 화면은 <code>골목 빵집 / 아침</code>으로 생성한 결과입니다.</sub>
+</p>
 
 ---
 
@@ -78,6 +84,14 @@
 | **투명 PNG** | 512px, 종이색 카운터가 흰 덩어리가 아니라 진짜 구멍 |
 | **파비콘 세트** | ICO 16·32·48 + apple-touch-icon 180 |
 | **공유 링크** | 세 방향과 방향별 리롤까지 그대로 재현 |
+
+<p align="center">
+  <img src="docs/studio-exports.png" alt="가로·세로·심볼 락업, 팔레트, 타입 스케일 패널" width="100%" />
+</p>
+
+<p align="center">
+  <sub>가로·세로·심볼 락업(컬러·1색·반전), 3색 예산으로 고른 팔레트, 그리고 타입 스케일까지 한 화면에서 확인하고 내려받습니다.</sub>
+</p>
 
 파일명은 `아침-icon-512.png`, `아침-favicon.ico`, `아침-apple-touch-icon.png`,
 `아침-가로-mono.svg`처럼 브랜드명을 따릅니다.
