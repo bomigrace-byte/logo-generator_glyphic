@@ -138,6 +138,21 @@ button:disabled {
   cursor: not-allowed;
 }
 
+/*
+  Korean copy wraps between words, not inside them. Long unbroken tokens
+  (paths, package names) still break rather than overflow.
+*/
+.about-copy h1,
+.about-copy h2,
+.about-copy h3,
+.about-copy p,
+.about-copy li,
+.about-copy dt,
+.about-copy dd {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
 /* The infinite dotted grid. --grid-size / --grid-x / --grid-y follow the camera. */
 .dot-grid {
   background-color: var(--color-canvas);

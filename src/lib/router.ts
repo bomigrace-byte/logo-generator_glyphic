@@ -31,9 +31,11 @@ export function usePath(): string {
   )
 }
 
-export type Route = { name: 'landing' } | { name: 'notfound' }
+export type Route = { name: 'landing' } | { name: 'about' } | { name: 'notfound' }
 
 export function matchRoute(path: string): Route {
   const p = path.replace(/\/+$/, '') || '/'
-  return p === '/' ? { name: 'landing' } : { name: 'notfound' }
+  if (p === '/') return { name: 'landing' }
+  if (p === '/about') return { name: 'about' }
+  return { name: 'notfound' }
 }

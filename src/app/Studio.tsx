@@ -289,7 +289,12 @@ export function Studio() {
       <header className="sticky top-0 z-30 border-b border-line bg-canvas/85 backdrop-blur-xl">
         <div className="mx-auto flex h-14 max-w-[1120px] items-center justify-between px-5 sm:px-8">
           <GlyphicLogo />
-          <span className="hidden text-[12.5px] text-muted sm:block">로고를 만들어요</span>
+          <div className="flex items-center gap-4">
+            <span className="hidden text-[12.5px] text-muted sm:block">로고를 만들어요</span>
+            <a href="/about" className="text-[12.5px] text-muted transition-colors hover:text-ink">
+              소개
+            </a>
+          </div>
         </div>
       </header>
 
