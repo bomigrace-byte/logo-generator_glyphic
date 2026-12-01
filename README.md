@@ -92,5 +92,14 @@ bun run test       # Vitest: 생성 엔진·공유 링크·내보내기·히스�
 
 ## Deploy
 
-`bun run build` 후 `deploy.json`(→ `dist/glyphic/index.js`, `dist/client`)으로
-Freebuff Sites에 배포합니다.
+Firebase Hosting에 정적 사이트(`dist/client`)로 배포합니다.
+
+```sh
+bun run build
+firebase login          # 최초 1회
+firebase deploy --only hosting
+```
+
+`firebase.json`이 `dist/client`를 공개하고 모든 경로를 `index.html`로 되돌립니다.
+Worker가 필요하면 `deploy.json`(→ `dist/glyphic/index.js`, `dist/client`)으로
+Freebuff Sites에도 배포할 수 있습니다.
