@@ -31,14 +31,6 @@
   <img alt="GitHub Actions" src="https://github.com/bomigrace-byte/logo-generator_glyphic/actions/workflows/firebase-hosting-merge.yml/badge.svg" />
 </p>
 
-<p align="center">
-  <img src="docs/studio-results.png" alt="Glyphic 스튜디오 결과 화면 — 아이디어명 '골목 빵집', 브랜드명 '아침'" width="100%" />
-</p>
-
-<p align="center">
-  <sub>아이디어명과 브랜드명을 넣으면 세 방향의 마크·팔레트·타입이 한 번에 나옵니다. 위 화면은 <code>골목 빵집 / 아침</code>으로 생성한 결과입니다.</sub>
-</p>
-
 ---
 
 ## 무엇을 만드는가
